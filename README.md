@@ -14,6 +14,7 @@ Functions
 Problem-Solving Exercises
 ## Programming Language
 C++
+Python 
 ## My Learning Goals
 Develop strong programming fundamentals
 Improve logical and analytical thinking
