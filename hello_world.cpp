@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-     court<<"hello,GitHub!";
+     cout<<"hello,GitHub!";
     return 0;
 }
