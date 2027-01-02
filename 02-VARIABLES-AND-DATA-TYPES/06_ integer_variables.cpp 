@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int marks = 90;
+    int age = 17;
+    int year = 2027;
+    
+    cout<<"marks are:"<<marks<<endl;
+    
+    cout<<"age is:"<<age<<endl;
+
+    cout<<"year is:"<<year<<endl;
+
+    return 0;
+}
